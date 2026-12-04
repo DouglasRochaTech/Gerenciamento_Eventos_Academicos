@@ -31,7 +31,8 @@ INSERT INTO participantes (CPF, nome, email, tipo)
 VALUES
 ('12341234123', 'Joana', 'Joana@gmail.com', 'Professor'),
 ('43214321321', 'João', 'Joao@hotmail.com', 'Estudante'),
-('14142323423', 'José', 'Jose@gmail.com', 'Estudante');
+('14142323423', 'José', 'Jose@gmail.com', 'Estudante'),
+('67676767676', 'Jonas', 'Jonas@gmail.com', 'Estudante');
 
 INSERT INTO eventos (nome, horario)
 VALUES
